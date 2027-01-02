@@ -1,0 +1,69 @@
+{
+  "app": "parental-leave",
+  "schema": 1,
+  "updated": "2027-01-03",
+  "source": "고용보험법 시행령 제95조·제95조의3·제104조의2(2025-01-01 시행 개정 금액, 2027-01-01 시행본에서 금액 변경 없음)",
+  "data": {
+    "floor": 700000,
+    "general": [
+      {
+        "to": 3,
+        "rate": 100,
+        "cap": 2500000
+      },
+      {
+        "to": 6,
+        "rate": 100,
+        "cap": 2000000
+      },
+      {
+        "to": 18,
+        "rate": 80,
+        "cap": 1600000
+      }
+    ],
+    "single": [
+      {
+        "to": 3,
+        "rate": 100,
+        "cap": 3000000
+      },
+      {
+        "to": 6,
+        "rate": 100,
+        "cap": 2000000
+      },
+      {
+        "to": 18,
+        "rate": 80,
+        "cap": 1600000
+      }
+    ],
+    "both": {
+      "caps": [
+        2500000,
+        2500000,
+        3000000,
+        3500000,
+        4000000,
+        4500000
+      ],
+      "rate": 100,
+      "childMonths": 18
+    },
+    "maxMonths": 12,
+    "extMonths": 18,
+    "extMinEach": 3,
+    "insuredDays": 180,
+    "reduce": {
+      "first": 10,
+      "firstRate": 100,
+      "firstCap": 2500000,
+      "restRate": 80,
+      "restCap": 1600000,
+      "floor": 500000,
+      "minAfter": 15,
+      "maxAfter": 35
+    }
+  }
+}
