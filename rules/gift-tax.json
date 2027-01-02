@@ -1,0 +1,50 @@
+{
+  "app": "gift-tax",
+  "schema": 1,
+  "updated": "2027-01-02",
+  "source": "상속세 및 증여세법(2027년 적용)",
+  "data": {
+    "limit": {
+      "spouse": 600000000,
+      "adult": 50000000,
+      "minor": 20000000,
+      "parent": 50000000,
+      "kin": 10000000,
+      "other": 0
+    },
+    "marriage": 100000000,
+    "years": 10,
+    "minBase": 500000,
+    "brackets": [
+      {
+        "upTo": 100000000,
+        "rate": 10,
+        "ded": 0
+      },
+      {
+        "upTo": 500000000,
+        "rate": 20,
+        "ded": 10000000
+      },
+      {
+        "upTo": 1000000000,
+        "rate": 30,
+        "ded": 60000000
+      },
+      {
+        "upTo": 3000000000,
+        "rate": 40,
+        "ded": 160000000
+      },
+      {
+        "upTo": null,
+        "rate": 50,
+        "ded": 459999999.99999994
+      }
+    ],
+    "skipRate": 30,
+    "skipHighRate": 40,
+    "skipHighOver": 2000000000,
+    "reportRate": 3
+  }
+}

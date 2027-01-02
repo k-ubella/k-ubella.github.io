@@ -1,0 +1,31 @@
+{
+  "app": "car-pay",
+  "schema": 1,
+  "updated": "2027-01-02",
+  "source": "지방세법 제12조·제127조, 지방세특례제한법 제67조(경차 감면), 2027년 1월 기준",
+  "data": {
+    "acqRate": 7,
+    "lightRate": 4,
+    "lightRelief": 750000,
+    "lightReliefUntil": "2027-12-31",
+    "ccBands": [
+      {
+        "upTo": 1000,
+        "per": 80
+      },
+      {
+        "upTo": 1600,
+        "per": 140
+      },
+      {
+        "upTo": null,
+        "per": 200
+      }
+    ],
+    "ageCutFrom": 3,
+    "ageCutPer": 5,
+    "ageCutMax": 50,
+    "eduRate": 30,
+    "evBase": 100000
+  }
+}

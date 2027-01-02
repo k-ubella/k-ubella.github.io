@@ -1,0 +1,30 @@
+{
+  "app": "cheongyak-score",
+  "schema": 1,
+  "updated": "2027-01-02",
+  "source": "주택공급에 관한 규칙 별표 1(가점제 적용기준)",
+  "data": {
+    "home": {
+      "base": 2,
+      "step": 2,
+      "max": 32,
+      "ageStart": 30
+    },
+    "family": {
+      "base": 5,
+      "step": 5,
+      "max": 35,
+      "maxCount": 6,
+      "parentYears": 3
+    },
+    "account": {
+      "under6": 1,
+      "under12": 2,
+      "base1y": 3,
+      "step": 1,
+      "max": 17,
+      "spouseShare": 0.5,
+      "spouseCap": 3
+    }
+  }
+}

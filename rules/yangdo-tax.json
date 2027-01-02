@@ -1,0 +1,122 @@
+{
+  "app": "yangdo-tax",
+  "schema": 1,
+  "updated": "2027-01-02",
+  "source": "소득세법(2026-12-22 공포, 2027-01-01 시행)",
+  "data": {
+    "exemptLimit": 1200000000,
+    "minHold": 2,
+    "needLiveAdjusted": 2,
+    "brackets": [
+      {
+        "upTo": 14000000,
+        "rate": 6,
+        "ded": 0
+      },
+      {
+        "upTo": 50000000,
+        "rate": 15,
+        "ded": 1260000
+      },
+      {
+        "upTo": 88000000,
+        "rate": 24,
+        "ded": 5760000
+      },
+      {
+        "upTo": 150000000,
+        "rate": 35,
+        "ded": 15440000
+      },
+      {
+        "upTo": 300000000,
+        "rate": 38,
+        "ded": 19940000
+      },
+      {
+        "upTo": 500000000,
+        "rate": 40,
+        "ded": 25940000
+      },
+      {
+        "upTo": 1000000000,
+        "rate": 42,
+        "ded": 35940000
+      },
+      {
+        "upTo": null,
+        "rate": 45,
+        "ded": 65940000
+      }
+    ],
+    "surcharge": [
+      {
+        "from": 0,
+        "two": 5,
+        "three": 10
+      },
+      {
+        "from": 2028,
+        "two": 10,
+        "three": 15
+      },
+      {
+        "from": 2029,
+        "two": 20,
+        "three": 30
+      }
+    ],
+    "ltdMinHold": 3,
+    "ltdGeneral": {
+      "per": 2,
+      "max": 30
+    },
+    "ltdOneMinLive": 2,
+    "ltdOne": [
+      {
+        "from": 0,
+        "holdPer": 4,
+        "holdMax": 40,
+        "livePer": 4,
+        "liveMax": 40,
+        "limit": null,
+        "label": "1세대 1주택(보유 4% + 거주 4%)"
+      },
+      {
+        "from": 2028,
+        "holdPer": 2,
+        "holdMax": 20,
+        "livePer": 6,
+        "liveMax": 60,
+        "limit": 2000000000,
+        "label": "1세대 1주택 2028년(보유 2% + 거주 6%)"
+      },
+      {
+        "from": 2029,
+        "holdPer": 0,
+        "holdMax": 0,
+        "livePer": 8,
+        "liveMax": 80,
+        "limit": 1000000000,
+        "label": "1세대 1주택 2029년~(거주 8%)"
+      }
+    ],
+    "oneNoGeneralFrom": 2029,
+    "basic": 2500000,
+    "bigBasic": {
+      "from": 2027,
+      "amount": 25000000,
+      "live": 10,
+      "maxSell": 3000000000
+    },
+    "shortRates": {
+      "house1": 70,
+      "house2": 60,
+      "other1": 50,
+      "other2": 40
+    },
+    "localRate": 10,
+    "adjusted": "서울 25개 구 전체, 경기 과천·광명·하남·의왕·구리, 성남 분당·수정·중원, 수원 영통·장안·팔달, 안양 동안, 용인 수지·기흥, 화성 동탄",
+    "adjustedAsOf": "2026년 12월"
+  }
+}

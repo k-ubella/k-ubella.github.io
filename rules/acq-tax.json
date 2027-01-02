@@ -1,0 +1,29 @@
+{
+  "app": "acq-tax",
+  "schema": 1,
+  "updated": "2027-01-02",
+  "source": "지방세법 제11조·제13조의2, 지방세특례제한법(2027-01 기준), 국토교통부 조정대상지역 공고",
+  "data": {
+    "houseLow": 6,
+    "houseHigh": 9,
+    "heavyMid": 8,
+    "heavyTop": 12,
+    "heavyEdu": 0.4,
+    "farmBig": 0.2,
+    "farmMidBig": 0.6,
+    "farmTopBig": 1,
+    "giftRate": 3.5,
+    "giftEdu": 0.3,
+    "giftHeavyMin": 3,
+    "inheritRate": 2.8,
+    "inheritEdu": 0.16,
+    "otherRate": 4,
+    "otherEdu": 0.4,
+    "otherFarm": 0.2,
+    "firstLimit": 12,
+    "firstCap": 200,
+    "firstCapYoung": 300,
+    "adjusted": "서울 25개 구 전체, 경기 과천·광명·하남·의왕·구리, 성남 분당·수정·중원, 수원 영통·장안·팔달, 안양 동안, 용인 수지·기흥, 화성 동탄",
+    "adjustedAsOf": "2026-12"
+  }
+}
