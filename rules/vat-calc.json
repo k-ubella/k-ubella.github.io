@@ -1,0 +1,53 @@
+{
+  "app": "vat-calc",
+  "schema": 1,
+  "updated": "2027-01-03",
+  "source": "부가가치세법·시행령(업종별 부가가치율), 2026-12-22 공포 개정(카드매출세액공제 1.3% 2027년 말까지)",
+  "data": {
+    "vatRate": 10,
+    "simpleLimit": 104000000,
+    "simpleLimitSpecial": 48000000,
+    "exempt": 48000000,
+    "purchaseRate": 0.5,
+    "card": {
+      "rate": 1.3,
+      "cap": 10000000,
+      "salesCap": 1000000000,
+      "until": "2027-12-31",
+      "afterRate": 1,
+      "afterCap": 5000000
+    },
+    "sectors": [
+      {
+        "key": "retail",
+        "name": "소매·음식점",
+        "rate": 15
+      },
+      {
+        "key": "make",
+        "name": "제조·농림어업·소화물 운송",
+        "rate": 20
+      },
+      {
+        "key": "stay",
+        "name": "숙박업",
+        "rate": 25
+      },
+      {
+        "key": "build",
+        "name": "건설·운수·창고·정보통신",
+        "rate": 30
+      },
+      {
+        "key": "etc",
+        "name": "그 밖의 서비스업",
+        "rate": 30
+      },
+      {
+        "key": "pro",
+        "name": "금융·보험·전문서비스·사업지원·부동산",
+        "rate": 40
+      }
+    ]
+  }
+}
